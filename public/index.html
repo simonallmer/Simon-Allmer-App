@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#000000">
+<meta name="color-scheme" content="dark">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<meta name="apple-mobile-web-app-title" content="Simon Allmer">
+<meta name="description" content="Simon Allmer — The Super App of Entertainment. Play, read, watch and listen across every world of the studios.">
+<title>Simon Allmer</title>
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="icon" href="app/img/icon-192.png">
+<link rel="apple-touch-icon" href="app/img/icon-180.png">
+<link rel="preload" href="app/fonts/jost-latin-300-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="app/fonts/cormorant-garamond-latin-300-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="app/css/sa.css">
+</head>
+<body>
+
+<div id="splash" aria-hidden="true"><img src="app/img/sa-mark.png" alt=""></div>
+
+<header class="top">
+  <a class="wordmark" href="#/" aria-label="Simon Allmer, home"><img src="app/img/sa-wordmark.png" alt="Simon Allmer"></a>
+  <a id="avatar" class="avatar" href="#/profile" aria-label="Profile">
+    <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="8.4" r="3.6"/><path d="M5 20c.9-3.7 3.6-5.6 7-5.6s6.1 1.9 7 5.6"/></svg>
+    <span></span>
+  </a>
+</header>
+
+<main>
+  <div id="home" class="view"></div>
+  <div id="store" class="view" hidden></div>
+  <div id="oracle" class="view" hidden></div>
+  <div id="profile" class="view" hidden></div>
+</main>
+
+<nav class="tabs" aria-label="Sections">
+  <a href="#/" data-view="home">Home</a>
+  <a href="#/store" data-view="store">Store</a>
+  <a href="#/oracle" data-view="oracle">Oracle</a>
+  <a href="#/profile" data-view="profile">Profile</a>
+</nav>
+
+<div id="world" hidden>
+  <div id="world-frame"></div>
+  <div class="world-veil" aria-hidden="true"><img src="app/img/sa-mark.png" alt=""><span id="world-name"></span></div>
+  <button id="world-exit" type="button" aria-label="Back to Simon Allmer"><img src="app/img/sa-mark.png" alt=""></button>
+</div>
+
+<script type="module" src="app/js/app.js"></script>
+</body>
+</html>

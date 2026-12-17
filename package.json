@@ -1,0 +1,25 @@
+{
+  "name": "simon-allmer-app",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Simon Allmer — the super app of entertainment. One folder for web, Android and iOS.",
+  "scripts": {
+    "sync": "./sync-worlds.sh",
+    "serve": "npx -y serve public -l 5050",
+    "deploy": "./sync-worlds.sh && firebase deploy --only hosting",
+    "android": "./sync-worlds.sh && npx cap sync android && npx cap open android",
+    "ios": "./sync-worlds.sh && npx cap sync ios && npx cap open ios",
+    "icons": "npx -y @capacitor/assets generate --iconBackgroundColor '#000000' --splashBackgroundColor '#000000'"
+  },
+  "dependencies": {
+    "@capacitor/android": "^9.2.0",
+    "@capacitor/app": "^9.0.2",
+    "@capacitor/core": "^9.2.0",
+    "@capacitor/ios": "^9.2.0",
+    "@capacitor/splash-screen": "^9.0.2",
+    "@capacitor/status-bar": "^9.0.2"
+  },
+  "devDependencies": {
+    "@capacitor/cli": "^9.2.0"
+  }
+}

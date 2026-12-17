@@ -1,0 +1,11 @@
+node_modules/
+.firebase/
+.DS_Store
+# the worlds are copies; their source of truth is each project's own folder
+public/worlds/
+# Apple system fonts kept for design work only, never shipped
+design/fonts/futory/
+
+# scratch
+.tmp/
+Claude outputs/
